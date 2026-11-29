@@ -24,13 +24,14 @@ bevy = { version = "0.20", default-features = false, features =  [
     "std",
     "bevy_log"
 ]}
-bevy-inspector-egui = { git = "https://github.com/taboky-dev/bevy-inspector-egui.git", rev = "9a5b086", optional = true }
+bevy-inspector-egui = { git = "https://github.com/taboky-dev/bevy-inspector-egui.git", rev = "6ebd4f81ce16766f6e54f96c721d4bd14eb9758e", optional = true }
 fastrand = "2.5"
 
 [dev-dependencies]
 bevy = { version = "0.20", default-features = false, features =  [
     "bevy_color",
     "bevy_core_pipeline",
+    "scene",
     "bevy_asset",
     "bevy_log",
     "bevy_pbr",

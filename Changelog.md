@@ -1,6 +1,8 @@
 ### v0.5
 * migrate to bevy 0.20
 * update fastrand
+* update bevy-inspector-egui to latest 0.20-compatible rev
+* implement `FromTemplate` for `Tree` so trees can be spawned via Bevy Scene Notation (e.g. `bsn! { Tree { seed: 1, ... } }`)
 
 ### v0.4
 * migrate to bevy 0.19

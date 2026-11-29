@@ -36,7 +36,7 @@ impl Plugin for TreeProceduralGenerationPlugin {
     }
 }
 
-#[derive(Component, Reflect, Clone, Debug)]
+#[derive(Component, Reflect, Clone, Debug, FromTemplate)]
 #[component(on_add = new_tree_component_added)]
 pub struct Tree {
     /// the seed for the rng (same seed and TreeMeshSettings = same tree mesh)
@@ -45,9 +45,11 @@ pub struct Tree {
     /// the settings to use for this tree; if set to none the settings from the global TreeMeshSettings resource are used
     pub tree_mesh_settings_override: Option<TreeMeshSettings>,
     /// defaults to Color::WHITE
+    #[template(built_in)]
     pub bark_material_override: Option<MeshMaterial3d<StandardMaterial>>,
     /// defaults to green -> Color::LinearRgba(LinearRgba { red: 0.0, green: 1.0, blue: 0.0, alpha: 1.0 }
     /// recommendation: AlphaMode::Mask(0.x) is recommend to be set for the leaves (depending on the texture used)
+    #[template(built_in)]
     pub leaf_material_override: Option<MeshMaterial3d<StandardMaterial>>,
 }
 
